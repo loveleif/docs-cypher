@@ -10,7 +10,7 @@ Neo4j's xref:indexes/semantic-indexes/vector-indexes.adoc[] and xref:functions/v
 A prerequisite for using these features is that vector embeddings have been set as properties of these entities.
 The GenAI plugin enables the creation of such embeddings using GenAI providers.
 
-To use the GenAI plugin you need an account and API credentials from any of the following GenAI providers: xref:genai-integrations.adoc#vertex-ai[], xref:genai-integrations.adoc#openai[], xref:genai-integrations.adoc#azure-openai[], and xref:genai-integrations.adoc#amazon-bedrock[].
+To use the GenAI plugin you need an account and API credentials from any of the following GenAI providers: xref:plugin/gen-ai/genai-integrations.adoc#vertex-ai[], xref:plugin/gen-ai/genai-integrations.adoc#openai[], xref:plugin/gen-ai/genai-integrations.adoc#azure-openai[], and xref:plugin/gen-ai/genai-integrations.adoc#amazon-bedrock[].
 
 To learn more about using embeddings in Neo4j, see xref:indexes/semantic-indexes/vector-indexes.adoc#embeddings[Vector indexes -> Vectors and embeddings in Neo4j].
 
@@ -57,15 +57,15 @@ genai.vector.encode(resource :: STRING, provider :: STRING, configuration :: MAP
 
 * The `resource` (a `STRING`) is the object to transform into an embedding, such as a chunk text or a node/relationship property.
 * The `provider` (a `STRING`) is the case-insensitive identifier of the provider to use.
-See identifiers under xref:genai-integrations.adoc#ai-providers[] for supported options.
+See identifiers under xref:plugin/gen-ai/genai-integrations.adoc#ai-providers[] for supported options.
 * The `configuration` (a `MAP`) contains provider-specific settings, such as which model to invoke, as well as any required API credentials.
-See xref:genai-integrations.adoc#ai-providers[] for details of each supported provider.
+See xref:plugin/gen-ai/genai-integrations.adoc#ai-providers[] for details of each supported provider.
 Note that because this argument may contain sensitive data, it is obfuscated in the link:https://neo4j.com/docs/operations-manual/current/monitoring/logging/[query.log].
 However, if the function call is misspelled or the query is otherwise malformed, it may be logged without being obfuscated.
 
 [NOTE]
 This function sends one API request every time it is called, which may result in a lot of overhead in terms of both network traffic and latency.
-If you want to generate many embeddings at once, use xref:genai-integrations.adoc#multiple-embeddings[].
+If you want to generate many embeddings at once, use xref:plugin/gen-ai/genai-integrations.adoc#multiple-embeddings[].
 
 
 [.tabbed-example]
@@ -184,9 +184,9 @@ genai.vector.encodeBatch(resources :: LIST<STRING>, provider :: STRING, configur
 
 * The `resources` (a `LIST<STRING>`) parameter is the list of objects to transform into embeddings, such as chunks of text.
 * The `provider` (a `STRING`) is the case-insensitive identifier of the provider to use.
-See xref:genai-integrations.adoc#ai-providers[] for supported options.
+See xref:plugin/gen-ai/genai-integrations.adoc#ai-providers[] for supported options.
 * The `configuration` (a `MAP`) specifies provider-specific settings such as which model to invoke, as well as any required API credentials.
-See xref:genai-integrations.adoc#ai-providers[] for details of each supported provider.
+See xref:plugin/gen-ai/genai-integrations.adoc#ai-providers[] for details of each supported provider.
 Note that because this argument may contain sensitive data, it is obfuscated in the link:https://neo4j.com/docs/operations-manual/current/monitoring/logging/[query.log].
 However, if the function call is misspelled or the query is otherwise malformed, it may be logged without being obfuscated.
 

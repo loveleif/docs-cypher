@@ -1,0 +1,7 @@
+= Gen AI procedures and functions
+
+
+* Text completion
+** xref:plugin/gen-ai/text/completion/text-completion-procedure.adoc[ai.text.completion] procedure
+** xref:plugin/gen-ai/text/completion/text-completion-function.adoc[ai.text.completion] function
+** xref::plugin/gen-ai/text/completion/providers.adoc[ai.text.completion.providers] procedure

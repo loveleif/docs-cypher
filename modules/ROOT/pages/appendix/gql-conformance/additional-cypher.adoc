@@ -194,7 +194,7 @@ REMOVE n:$($label)
 | Cypher feature
 | Description
 
-| xref:genai-integrations.adoc#single-embedding[`genai.vector.encode()`]
+| xref:plugin/gen-ai/genai-integrations.adoc#single-embedding[`genai.vector.encode()`]
 | Generates a vector embedding for a single value.
 
 |===

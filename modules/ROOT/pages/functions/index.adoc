@@ -95,7 +95,7 @@ Database functions provide information about databases.
 [options="header"]
 |===
 | Function | Signature | Description
-1.1+| xref:genai-integrations.adoc#single-embedding[`genai.vector.encode()`]  | `genai.vector.encode(resource :: STRING, provider :: STRING, configuration :: MAP = {}) :: LIST<FLOAT>` | Encode a given resource as a vector using the named provider.
+1.1+| xref:plugin/gen-ai/genai-integrations.adoc#single-embedding[`genai.vector.encode()`]  | `genai.vector.encode(resource :: STRING, provider :: STRING, configuration :: MAP = {}) :: LIST<FLOAT>` | Encode a given resource as a vector using the named provider.
 |===
 
 
